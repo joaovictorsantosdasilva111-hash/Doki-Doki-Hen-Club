@@ -11,7 +11,7 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
         WebView view = new WebView(this);
         WebSettings settings = view.getSettings();
-        settings.setJavaScriptEnabled(false);
+        settings.setJavaScriptEnabled(true);
         settings.setAllowFileAccess(true);
         view.setBackgroundColor(0xFF111111);
         setContentView(view);
