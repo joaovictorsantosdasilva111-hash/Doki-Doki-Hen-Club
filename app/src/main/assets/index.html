@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doki Doki Hen Club</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#17101e;color:#fff;font-family:Arial,sans-serif}
+main{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;gap:16px}
+img{display:block;max-width:100%;max-height:76vh;object-fit:contain;border-radius:16px}
+button{border:0;border-radius:24px;padding:14px 24px;background:#f08acb;color:#38143a;font-size:16px;font-weight:bold}
+#slide{display:none}
+</style>
+</head>
+<body>
+<main>
+  <img id="cover" src="cover.png" alt="Capa Doki Doki Hen Club">
+  <button id="open">Entrar no clube</button>
+  <img id="slide" src="slide.png" alt="Apresentação original">
+</main>
+<script>
+document.getElementById('open').addEventListener('click',function(){
+  document.getElementById('cover').style.display='none';
+  this.style.display='none';
+  document.getElementById('slide').style.display='block';
+});
+</script>
+</body>
+</html>
